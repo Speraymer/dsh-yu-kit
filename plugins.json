@@ -1,6 +1,6 @@
 {
   "kit": "dsh-yu-kit",
-  "kitVersion": "1.1.0",
+  "kitVersion": "1.1.1",
   "description": "把「蓝色大肥鱼」这套 DSH 插件套件一次性装进一个 profile：人格、记忆、三个内容源、两个出口、微信通道、多模态生成。",
   "requires": {
     "dsh": ">=0.2.1-rc.3",
@@ -33,8 +33,8 @@
     },
     {
       "name": "dsh-yu-memory",
-      "version": "3.0.1",
-      "source": "github:Speraymer/dsh-yu-memory#8481f83b755199bc50a7445c123bf91441c228e1",
+      "version": "3.1.0",
+      "source": "github:Speraymer/dsh-yu-memory#5b198836d3233a5918ea78db0869afc20c61b291",
       "layer": "memory",
       "self": true,
       "does": "两层被动记忆：长期记忆 store.json + 会淡忘的对话记忆 chat.json；工具 remember_global / forget_global",
@@ -43,8 +43,8 @@
     },
     {
       "name": "dsh-yu-mood",
-      "version": "2.0.2",
-      "source": "github:Speraymer/dsh-yu-mood#f7d43765a075917ab144ba1f822b89e746e0d498",
+      "version": "2.4.0",
+      "source": "github:Speraymer/dsh-yu-mood#a744fb3a70343f93ee60763c277df38cc5368c61",
       "layer": "persona",
       "self": true,
       "does": "每轮聊完自动判断情绪涨跌，右下角挂件点开看数值/情绪/时间线",
@@ -116,8 +116,8 @@
     },
     {
       "name": "dsh-yu-speak",
-      "version": "2.0.2",
-      "source": "github:Speraymer/dsh-yu-speak#c1a23fc9ad5091c21577e19c1ce0a792bd42ce06",
+      "version": "2.3.0",
+      "source": "github:Speraymer/dsh-yu-speak#64eaf786feeb8a48237fb67b783e89b0e0e3a5a1",
       "layer": "exit",
       "self": true,
       "does": "按本地概率与冷却规则决定要不要自己发起一轮对话（主动开口）",

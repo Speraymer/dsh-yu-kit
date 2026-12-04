@@ -1,6 +1,6 @@
 # dsh-yu-kit
 
-当前版本 **v1.1.0**。[package.json](package.json)
+当前版本 **v1.1.1**。安装清单已同步记忆、情绪和语音插件。[package.json](package.json)
 
 把「蓝色大肥鱼」这套 DSH 插件套件一次装进一个 profile：**人格 + 记忆 + 三个内容源 + 两个出口 + 微信通道 + 多模态生成**。
 
